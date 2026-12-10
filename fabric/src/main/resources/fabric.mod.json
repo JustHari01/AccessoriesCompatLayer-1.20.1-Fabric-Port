@@ -2,8 +2,7 @@
   "schemaVersion": 1,
   "id": "${mod_id}",
   "provides": [
-    "tclayer",
-    "cclayer"
+    "tclayer"
   ],
   "version": "${mod_version}",
   "name": "${mod_name}",

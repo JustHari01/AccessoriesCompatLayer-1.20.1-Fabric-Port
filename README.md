@@ -1,30 +1,38 @@
-# Accessories Compatibility Layer (Unofficial 1.20.1 Fabric Port)
+# Accessories Compatibility Layer (UNOFFICIAL) — Fabric 1.20.1
 
-An unofficial Fabric port of Wisp Forest's Accessories Compatibility Layer for Minecraft 1.20.1. It adapts the Trinkets API to Accessories so mods using either API can share accessory slots and behavior.
+An unofficial Fabric backport of Wisp Forest's Accessories Compatibility Layer for Minecraft 1.20.1. It adapts the Trinkets API to Accessories so compatible mods can use Accessories slots and behavior.
 
-This port targets **Minecraft 1.20.1 and Fabric only**. It does not include the upstream NeoForge or Curios integrations.
+This project is maintained independently by JustHari01 and is not affiliated with or endorsed by Wisp Forest, the Accessories project, or the Trinkets project.
 
 ## Requirements
 
 - Minecraft 1.20.1
 - Fabric Loader 0.16.10 or newer
-- Fabric API
+- Fabric API for Minecraft 1.20.1
 - Accessories 1.0.0-beta.49+1.20.1 or newer
 - Trinkets 3.7.2 or newer
 - oωo (owo-lib) 0.11.2+1.20 or newer
 
-## Installation
+Install the listed dependencies on both client and server. Mod Menu is optional.
 
-Install the required mods above on the client and server, then place this port's JAR in the `mods` folder. This compatibility layer does not replace Accessories or Trinkets.
+## Port scope
 
-## Port scope and testing
+This release targets Fabric 1.20.1. It includes the Trinkets compatibility path. It does not include the upstream Curios or NeoForge integrations, and it does not replace Accessories or Trinkets.
 
-The port updates the shared Accessories hooks and Trinkets wrappers to the 1.20.1 APIs. Slot compatibility data is synchronized through Fabric's 1.20.1 networking API when the server sends datapack contents to a player. The build passes and the development client completed its initial resource load with Accessories, Trinkets, Fabric API, oωo, Cloth Config, and Cardinal Components loaded together. The in-world slot-sync behavior still needs testing in a real multiplayer or integrated-world session.
+## Verification status
 
-This is an unofficial community port and is not affiliated with Wisp Forest, the Accessories project, or the Trinkets project. If a feature depends on an API that does not exist in the 1.20.1 dependency versions, it is not included here.
+The port JAR was loaded in a Minecraft 1.20.1 development client with Accessories, Trinkets, Fabric API, oωo, Cloth Config, Cardinal Components, and Mod Menu present. The client reached resource loading. Slot synchronization in an integrated or multiplayer world has not been verified.
 
-## Credits and license
+## License and source
 
-Original project: [Accessories Compatibility Layer](https://github.com/wisp-forest/accessories-compat-layer), by Wisp Forest / blodhgarm. This port is maintained by JustHari01. The upstream MIT license and copyright notice are retained in `LICENSE`.
+The port follows the upstream MIT license. The upstream license and copyright notice are included in this repository and JAR.
 
-AI disclosure: AI assistance was used for the 1.20.1 compatibility port and debugging; the build and development-client startup were checked locally.
+- Port source: https://github.com/JustHari01/AccessoriesCompatLayer-1.20.1-Fabric-Port
+- Upstream source: https://github.com/wisp-forest/accessories-compat-layer/tree/1.21.1
+- Upstream project: https://modrinth.com/mod/accessories-compat-layer
+
+## Credits
+
+Original project by Wisp Forest / blodhgarm. Thanks to TheIllusiveC4 and emilyploszaj for Accessories contributions, and to the Trinkets contributors for the compatibility API.
+
+AI disclosure: AI assistance was used while porting and debugging the code, preparing this project page, and creating the custom project icon.

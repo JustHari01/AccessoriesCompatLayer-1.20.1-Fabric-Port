@@ -84,6 +84,10 @@ sourceSets {
             exclude("io/wispforest/accessories_compat/trinkets/mixin/events/TrinketEquipCallbackMixin.java")
             exclude("io/wispforest/accessories_compat/trinkets/mixin/events/TrinketUnequipCallbackMixin.java")
         }
-        resources.srcDirs.add(File("src/generated"))
+        resources {
+            exclude("accessories_compat_layer-curios.mixins.json")
+            exclude("resourcepacks/curios_curio_compat/**")
+            srcDirs.add(File("src/generated"))
+        }
     }
 }

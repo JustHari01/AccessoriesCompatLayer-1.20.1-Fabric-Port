@@ -45,12 +45,16 @@ publishing {
         }
     }
 
-    repositories {
-        maven {
-            url = uri(ENV["MAVEN_URL"]!!)
-            credentials {
-                username = ENV["MAVEN_USER"]
-                password = ENV["MAVEN_PASSWORD"]
+    // Local builds and CurseForge releases do not require a Maven publishing
+    // destination. Configure the remote repository only when explicitly set.
+    if (ENV["MAVEN_URL"] != null) {
+        repositories {
+            maven {
+                url = uri(ENV["MAVEN_URL"]!!)
+                credentials {
+                    username = ENV["MAVEN_USER"]
+                    password = ENV["MAVEN_PASSWORD"]
+                }
             }
         }
     }
